@@ -1,0 +1,68 @@
+# Frontend dependencies
+frontend/node_modules/
+frontend/.pnp
+frontend/.pnp.js
+
+# Frontend testing
+frontend/coverage/
+
+# Next.js
+frontend/.next/
+frontend/out/
+
+# Frontend production
+frontend/build/
+
+# Backend dependencies
+backend/node_modules/
+
+# Backend build output
+backend/dist/
+backend/build/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Coverage
+backend/coverage/
+backend/.nyc_output/
+
+# Temp files
+backend/temp/
+backend/tmp/
+*.tmp
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Vercel
+.vercel/
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# PM2
+backend/.pm2/
+
+# Misc
+*.pem
+
+# Made with Bob
